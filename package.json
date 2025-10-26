@@ -1,0 +1,14 @@
+{
+  "name": "wave-simulator",
+  "version": "1.0.0",
+  "description": "Interactive sound wave simulator with real-time audio",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx http-server . -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wave Simulator - Interactive Sound & Visual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Wave Simulator</h1>
+      <p class="subtitle">Interactive Sound & Visual Experience</p>
+    </header>
+
+    <div class="main-content">
+      <div class="canvas-wrapper">
+        <canvas id="wave-canvas"></canvas>
+      </div>
+
+      <div class="info-panel">
+        <div class="info-section">
+          <h2>How to Use</h2>
+          <ul class="instructions">
+            <li><strong>Click and drag</strong> anywhere on the canvas</li>
+            <li><strong>Move up/down</strong> to control wave height (amplitude)</li>
+            <li><strong>Move left/right</strong> to control wave frequency</li>
+            <li>Sound plays in real-time as you drag</li>
+          </ul>
+        </div>
+
+        <div class="info-section">
+          <h2>Controls</h2>
+          <div class="control-info">
+            <div class="control-row">
+              <span class="icon">⬆️</span>
+              <span class="label">Higher = Taller waves (louder)</span>
+            </div>
+            <div class="control-row">
+              <span class="icon">⬇️</span>
+              <span class="label">Lower = Shorter waves (quieter)</span>
+            </div>
+            <div class="control-row">
+              <span class="icon">⬅️</span>
+              <span class="label">Left = Faster waves (higher pitch)</span>
+            </div>
+            <div class="control-row">
+              <span class="icon">➡️</span>
+              <span class="label">Right = Slower waves (lower pitch)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-section">
+          <h2>About</h2>
+          <p class="description">
+            This interactive simulator lets you create and control sound waves in real-time.
+            The visual representation shows a sine wave that matches the sound you're hearing.
+          </p>
+          <p class="tech-note">
+            Built with TypeScript, Web Audio API, and HTML5 Canvas.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>🎵 Drag to create waves • 🌊 Move to control sound • 🎨 Built with TypeScript</p>
+    </footer>
+  </div>
+
+  <script type="module" src="dist/index.js"></script>
+</body>
+</html>
